@@ -1,0 +1,223 @@
+Command,Sub-commandCategory,,Item,Data,Description
+02,,,,,Read the upper and lower frequencies
+03,,,,,Read the operating frequency
+07,,,,,Select the VFO mode
+07,00,,,,Select VFO A
+07,01,,,,Select VFO B
+08,,,,,Select the Memory mode
+0E,00,,,,Scan stop
+0E,01,,,,Scan start
+14,01,,,,Send/read the AF level (0000=min. to 0255=max.)
+15,01,,,00,Read the squelch status (squelch closed)
+15,01,,,01,Read the squelch status (squelch open)
+15,02,,,0000-0255,"Read the S-meter level
+(0000=0, 0051=1, 0102=2, 0153=3,
+0204=4, 0255=5)"
+15,11,,,0000-0255,"Read the Power meter level (0000=0, 0051=1, 0102=2, 0153=3,
+0204=4, 0255=5)"
+16,40,,,00,Send/read Noise Reduction OFF
+16,40,,,01,Send/read Noise Reduction ON
+1A,05,00,00,0000-0030,Send/read the LQA Decay setting (0000=Disable 0001 to 0030=1 to 30 days)
+1A,05,00,01,0000-0048,Send/read the BER Threshold level (0000 to 0048=0 to 48)
+1A,05,00,02,0000-0003,Send/read the Golay Threshold level (0000 to 0003=1 to 3)
+1A,05,00,03,0000-0004,Send/read the Error Threshold level (0000 to 0004=0 to 4)
+1A,05,00,04,0000|0001,"Send/read the Silent setting (0000=OFF, 0001=ON)"
+1A,05,00,05,0000-0010,"Send/read the Call Retry setting (0000=0 (OFF), 0001 to 0010=1 to 10)"
+1A,05,00,06,0001-0008,Send/read the LQA Average setting (0001 to 0008=1 to 8)
+1A,05,00,07,0000|0001,"Send/read the LQA Request setting (0000=OFF, 0001=ON)"
+1A,05,00,08,0000|0001,"Send/read the AMD Position setting (0000=Calling frame,
+0001=Acknowledgement frame)"
+1A,05,01,00,0000-0050,"Send/read the Beep Level (0000=OFF, 0001 to 50=1 to 50)"
+1A,05,01,01,0000-0050,"Send/read the Ringtone Level (0000=OFF, 0001 to 0050=1 to 50)"
+1A,05,01,02,0000-0005,"Send/read the CW Side Tone Level (0000=OFF, 0001 to 0050=1 to 50)
+   "
+1A,05,02,00,0000|0001,"Send/read the Accept Icom Selcall setting (0000=OFF, 0001=ON) • This is permanently set to ON."
+1A,05,02,01,0000|0001,"Send/read the Accept Open Selcall setting (0000=OFF, 0001=ON) • This is permanently set to ON."
+1A,05,02,02,0000|0001,"Send/read the Accept ALE setting (0000=OFF, 0001=ON)
+• This is permanently set to ON."
+1A,05,02,03,0000|0001,"Send/read the Accept RFDS setting (0000=OFF, 0001=ON)
+• This is permanently set to ON
+for AUS version, or OFF for other versions."
+1A,05,02,04,0000|0001,"Send/read the TX Open STUN Call setting
+(0000=OFF, 0001=ON)"
+1A,05,02,05,0002-0060,Send/read the RX Timeout timmer (0002 to 0060=2 to 60 seconds)
+1A,05,02,06,0000-0003,"Send/read the Auto Start Type setting (0000=OFF, 0001=Scan, 0002=Termination,
+0003=Scan in Link)"
+1A,05,02,07,0001-0026,"Send/read the Auto Start Wait Time setting
+(0001 to 0005=1 to 5 seconds,
+0006 to 0025=1 to 20 minutes, 0026=INFINITE)"
+1A,05,03,00,0000-0050,Send/read the Meter Squelch Level (0000 to 0050=0 to 50)
+1A,05,03,01,0000|0001,"Send/read the Noise Blanker setting (0000=OFF, 0001=ON)"
+1A,05,03,02,0000-0015,Send/read the Noise Blanker Level (0000 to 0015=0 to 15)
+1A,05,03,03,0000-0009,Send/read the Noise Blanker Depth (0000 to 0009=0 to 9)
+1A,05,03,04,0000-0015,Send/read the Clear Talk Level (0001 to 0015=1 to 15)
+1A,05,03,05,0000-0002,"Send/read the Preamplifier or Attenuator setting (0000=(Preamp) ON, 0001=OFF,
+0002=ATT ON)"
+1A,05,03,06,0000-0003,"Send/read the AGC setting (0000=OFF, 0001=FAST,
+0002=SLOW, 0003=AUTO)"
+1A,05,03,07,0000-0002,"Send/read the RF Power setting (00=LOW, 01=MID, 02=HIGH)"
+1A,05,03,08,0000|0001,"Send/read the Fan setting (0000=AUTO, 0001=CONTINUOUS)"
+1A,05,03,09,0000|0001,"Send/read the Speech Processor setting
+(0000=OFF, 0001=ON)"
+1A,05,03,10,0000-0010,"Send/read the Speech Processor Level
+(0000 to 0010=0 to 10)"
+1A,05,03,11,0000-0010,Send/read the Mic Gain (0000 to 0010=0 to10)
+1A,05,03,12,0000-0004,"Send/read the TX Timeout setting (0000=OFF, 0001=1 min., 0002=3
+min., 0003=5 min., 0004 =10 min.)"
+1A,05,03,13,0000-0004,"Send/read the CW Break-in setting (0000=OFF, 0001=0.5,
+0002=1, 0003=2, 0004=3 seconds)"
+1A,05,03,14,0000|0001,"Send/read the Tuner setting (0000=OFF, 0001=ON)"
+1A,05,03,15,0000|0001,"Send/read the PTT Tune setting (0000=OFF, 0001=ON)"
+1A,05,03,16,0000|0001,"Send/read the VFO Mode availability (0000=OFF, 0001=ON)"
+1A,05,03,17,0000|0001,"Send/read the VFO Split setting (0000=OFF, 0001=ON)"
+1A,05,03,18,0000|0001,"Send/read the Built-in Test Display (0000=OFF, 0001=ON)"
+1A,05,03,19,0000|0001,"Send/read the Opening Display (0000=OFF, 0001=ON)"
+1A,05,04,00,0000-0030,"Send/read the Link Interval setting (0001 to 0030=10 to 300 second(s)
+in 10 second steps)"
+1A,05,06,00,0000-0006,"Send/read the I Key setting (0000=Not assigned, 0001=Menu,
+0002=Manager, 0003=Setmode, 0004=Address list, 0005=Call In list, 0006=Call Out list)"
+1A,05,06,01,0000-0006,"Send/read the II Key setting (0000=Not assigned, 0001=Menu,
+0002=Manager, 0003=Setmode, 0004=Address list, 0005=Call In list, 0006=Call Out list)"
+1A,05,06,02,0000-0006,"Send/read the III Key setting (0000=Not assigned, 0001=Menu,
+0002=Manager, 0003=Setmode, 0004=Address list, 0005=Call In list, 0006=Call Out list)"
+1A,05,07,00,0000-0002,"Send/read the LSB mode capability (0000=Disable, 0001=RX,
+0002=RX & TX)"
+1A,05,07,01,0000,"Send/read the Offset frequency for the LSB mode
+(0000=1500 Hz)"
+1A,05,07,02,0001-0030,"Send/read the IF filter passband width for the LSB mode
+(0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,07,03,0001-0003,"Send/read the connector for the LSB mode data modulation when an external unit’s PTT is pushed (01=USB, 02=ACC, 03=TC4)"
+1A,05,08,00,0000-0002,"Send/read the USB mode capability (00=Disable, 01=RX, 02=RX & TX)"
+1A,05,08,01,0000,"Send/read the Offset frequency for
+  the USB mode
+(0000=1500 Hz)"
+1A,05,08,02,0001-0030,"Send/read the IF filter passband width for the USB mode
+(0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,08,03,0001-0003,"Send/read the connector for the USB mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,09,00,0000-0002,"Send/read the CW mode capability (0000=Disable, 0001=RX,
+0002=RX & TX)"
+1A,05,09,01,0000,Send/read the Offset frequency for the CW mode (0000=800 Hz)
+1A,05,09,02,0001-0030,"Send/read the IF filter passband width for the CW mode
+(0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,10,00,0000-0002,"Send/read the AM mode capability (0000=Disable, 0001=RX,
+0002=RX & TX)"
+1A,05,10,01,0000,Send/read the Offset frequency for the AM mode (0000=0 Hz)
+1A,05,10,02,0001-0050,"Send/read the IF filter passband width for the AM mode
+(0001 to 0050=200 to 10000 Hz in
+200 Hz steps)"
+1A,05,10,03,0001-0003,"Send/read the connector for the
+AM mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,11,00,0000-0002,"Send/read the RTTY mode capability (0000=Disable, 0001=RX,
+0002=RX & TX)"
+1A,05,11,01,0000-0006,"Send/read the RTTY mark frequency (0000=1200 Hz, 0001=1275 Hz,
+0002=1487.5 Hz, 0003=1615 Hz, 0004=1700 Hz, 0005=2100 Hz, 0006=2125 Hz)"
+1A,05,11,02,0000-0003,"Send/read the RTTY shift frequency (0000=170 Hz, 0001=200 Hz, 0002=425 Hz, 0003=850 Hz)"
+1A,05,11,03,0000|0001,"Send/read the keying polarity. (0000=NORMAL, 0001=REVERSE)"
+1A,05,12,00,0000-0002,"Send/read the LSBD1 mode capability (0000=Disable, 0001=RX, 0002=RX & TX)"
+1A,05,12,01,0000-0002,"Send/read the Offset frequency for the LSBD1 mode
+(0000=1500 Hz, 0001=1650 Hz,
+0002=1800 Hz)"
+1A,05,12,02,0001-0030,"Send/read the IF filter passband width for the LSBD1 mode
+(0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,12,03,0001-0003,"Send/read the connector for the LSBD1 mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,13,00,0000-0002,"Send/read the USBD1 mode capability (0000=Disable, 0001=RX, 0002=RX & TX)"
+1A,05,13,01,0000-0002,"Send/read the Offset frequency for the USBD1 mode
+(0000=1500 Hz, 0001=1650 Hz,
+0002=1800 Hz)"
+1A,05,13,02,0001-0030,"Send/read the IF filter passband width for the USBD1 mode (0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,13,03,0001-0003,"Send/read the connector for the USBD1 mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,14,00,0000-0002,"Send/read the LSBD2 mode capability (0000=Disable, 0001=RX, 0002=RX & TX)"
+1A,05,14,01,0000-0002,"Send/read the Offset frequency for the LSBD2 mode
+(0000=1500 Hz, 0001=1650 Hz,
+0002=1800 Hz)"
+1A,05,14,02,0001-0030,"Send/read the IF filter passband width for the LSBD2 mode
+(0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,14,03,0001-0003,"Send/read the connector for the LSBD2 mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,15,00,0000-0002,"Send/read the USBD2 mode capability (0000=Disable, 0001=RX, 0002=RX & TX)"
+1A,05,15,01,0000-0002,"Send/read the Offset frequency for the USBD2 mode
+(0000=1500 Hz, 0001=1650 Hz,
+0002=1800 Hz)"
+1A,05,15,02,0001-0030,"Send/read the IF filter passband width for the USBD2 mode (0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,15,03,0001-0003,"Send/read the connector for the USBD2 mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,16,00,0000-0002,"Send/read the LSBD3 mode capability (0000=Disable, 0001=RX, 0002=RX & TX)"
+1A,05,16,01,0000-0002,"Send/read the Offset frequency for the LSBD3 mode
+(0000=1500 Hz, 0001=1650 Hz,
+0002=1800 Hz)"
+1A,05,16,02,0001-0030,"Send/read the IF filter passband width for the LSBD3 mode
+(0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,16,03,0001-0003,"Send/read the connector for the LSBD3 mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,17,00,0000-0002,"Send/read the USBD3 mode capability
+(00=Disable, 01=RX, 02=RX & TX)"
+1A,05,17,01,0000-0002,"Send/read the Offset frequency for the USBD3 mode
+(0000=1500 Hz, 0001=1650 Hz,
+0002=1800 Hz)"
+1A,05,17,02,0001-0030,"Send/read the IF filter passband width for the USBD3 mode (0001 to 0030=100 to 3000 Hz in
+100 Hz steps)"
+1A,05,17,03,0001-0003,"Send/read the connector for the USBD3 mode data modulation when an external unit’s PTT is pushed (0001=USB, 0002=ACC, 0003=TC4)"
+1A,05,18,00,0000-0003,"Send/read the Scan type (0000=CALL, 0001=S-Meter,
+0002=Voice, 0003=All Memory)"
+1A,05,18,01,0000-0024,"Send/read the Voice Scan Resume setting
+(0000=OFF, 0001 to 0024=5 to 120
+seconds in 5 second steps)"
+1A,05,18,02,0000-0002,"Send/read the scan speed setting for the All Memory Scan
+(0000=LOW, 0001=MID, 0002=HIGH)"
+1A,05,19,00,0000-0010,"Send/read the Contrast setting of the LCD
+(0000 to 0010=0 to 10)"
+1A,05,19,01,0000-0010,"Send/read the Backlight brightness of the LCD
+(0000=OFF, 0001 to 0010=1 to 10)"
+1A,05,19,02,0000-0019,"Send/read the Backlight timer of the LCD
+(0000=OFF, 0001 to 0018=5 to
+90 seconds in 5 second steps, 0019=CONTINUOUS)"
+1A,05,19,03,0000-0007,"Send/read the Marquee times for the text scroll function (0000=OFF, 0001 to 0007=1 to 7 times)"
+1A,05,19,04,0000|0001,"Send/read the Home display setting (0000=Channel, 0001=VFO mode)"
+1A,05,20,00,0000|0001,"Send/read the Sellcall Silent mode
+setting
+(0000=OFF, 0001=ON)"
+1A,05,21,00,0000|0001,"Send/read the GPS data transfer speed
+(0000=4800 bps, 0001=9600 bps)"
+1A,05,21,01,0000|0001,"Send/read the CI-V data transfer speed (0000=300 bps, 0001=1200 bps,
+0002=4800 bps, 0003=9600 bps, 0004=19200 bps, 0005=38400 bps, 0006=AUTO)"
+1A,05,21,02,,Read the CI-V address setting (01h to Dfh)
+1A,05,21,03,0000|0001,"Send/read the output log setting from the serial port
+(0000=OFF, 0001=ON)"
+1A,07,,,0000|0255,"Send/read the Fan status (0000=OFF, 0255=ON)"
+1A,08,,,,Read the RSSI
+1A,09,,,0000-0003,"Send/read the Squelch Mode (0000=OFF, 0001=Call,
+0002=S-Meter, 0003=Voice)"
+1A,0A,,,0000-0255,Send/read the AF setting (0000=min. to 0255=max.)
+1A,0B,,,0000-0003,"Read the Hardware Model Version (0000=EXP, 0001=AUS,
+0002=UN, 0003=NoOP)"
+1A,0C,,,,"Send the Built-in test equipment • Connect the dummy load to the
+antenna connector, before sending this command."
+1A,34,,,0000-0255,"Read the TX/RX Mode setting (0000=LSB, 0001=USB, 0002=AM,
+0003=CW, 0004=RTTY, 0018=LSB D1, 0019=USB D1, 0020=LSB D2, 0021=USB D2, 0022=LSB D3, 0023=USB D3, 0255=No Mode)"
+1A,35,,,,Send the VFO Frequency
+1A,36,,,0000-0255,"Send the TX/RX Mode setting (0000=LSB, 0001=USB, 0002=AM,
+0003=CW, 0004=RTTY, 0018=LSB D1, 0019=USB D1, 0020=LSB D2, 0021=USB D2, 0022=LSB D3, 0023=USB D3)"
+1A,37,,,0000-0002,"Send/read the TX status (0000=RX, 0001=TX by PTT,
+0002=TX by ACC PTT)
+• If you want to change the TX status
+between the PTT and ACC PTT, first change to the RX status, then select the TX status."
+1A,38,,,,Send/read the memory channel (ASCII 1 to 20 characters)
+1A,40,,,,"Send the Hangup command
+While calling: Stop calling
+While linking the Selcall Phone Link or ALE link, sends the disconnect call."
+1A,41,,,,Send the ALE Call output setting
+1A,42,,,,Send the Selcall output setting
+1A,50,,,0000|0001,Send/read the Priority Network setting
+1A,53,,,,Send to output the transceiver’s channel list to a log.
+1A,54,,,,Send/read the Scan Type of the Network List.
+1A,60,,,,Read the GPS position
+1A,A3,,,,Read the Model information
+1C,00,,,00|01,"Send/read the PTT output setting (00=RX, 01=PTT TX)"
+1C,01,,,00-02,"Send the Antenna tuner operation (00=Through, 01=Tuner ON,
+02=Manual tune)
+Read the Antenna Tuner status (00=Tuner ON, 01=Through)"

@@ -1,0 +1,72 @@
+Basic function: to interface in real-time with F8101 for configuration.
+Main Window
+	current radio config
+		attenuator -- on/off
+			checkbutton
+		preamplifier -- on/off
+			checkbutton
+		speech processor -- on/off
+			checkbutton
+		power -- high/mid/low
+			combobox
+		mode -- AM/RTTY/CW/USB(-/D1/2/3)LSB(-/D1/2/3)
+			combobox
+		AGC -- Fast/Slow/Auto/Off
+			combobox
+		channel selection -- memory/VFOA/VFOB/Split(Separate RX/TX)
+				combobox
+			memory -- select from radio memories
+			VFO -- perhaps select from separate memory file?
+		AGC -- Fast/Slow/Auto/Off
+			combobox
+		volume
+			slider
+		clear talk -- 1-15 (default 10)
+			slider
+		meter squelch -- 0-15
+			slider
+		noise blanker -- on/off
+			checkbox
+			NB level -- 0-15 (default 10)
+				slider
+			NB depth -- 0-9
+				slider
+		clear talk -- on/off
+			checkbox
+			clear talk level -- 1-15
+				slider
+		mic gain -- 0-10
+			slider
+		dwell??
+		test display on power on
+
+	USB-D3 (TC4)
+		ALE 
+			NET ID
+			Call type:
+				Individual, 
+				IND-LQA, 
+				NET, 
+				NET-LQA, 
+				Sound, 
+				AMD
+			ALE ID to:  (one of known ALE calls)
+			ALE ID from:  (one of Self ID)
+		M110A
+			Data rate
+			Interleave
+			TDR
+				checkbutton
+
+
+Sub-windows
+	Netmon -- log of what's heard
+	LQA tables -- possible to retrieve and display these?
+	memories
+	Net ID
+	Other ID
+	Self ID
+
+
+Perhaps emply a COM port sharing program like VSP to use both this and RadCommSoft concurrently.
+Will need more info to communicate with the TC4 on the radio side and with MSCSuite via TCP/IP on the other.
